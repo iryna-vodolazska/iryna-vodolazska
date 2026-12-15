@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" role="img" aria-labelledby="title desc">
+<title id="title">Professional Evolution</title><desc id="desc">Banking and forensic economic analysis converge into an analytical foundation and data analytics specialization.</desc>
+<rect width="1000" height="630" rx="20" fill="#161b22"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#e6edf3">
+<text x="500" y="42" font-size="25" font-weight="bold" letter-spacing="2">PROFESSIONAL EVOLUTION</text>
+<rect x="40" y="65" width="448" height="205" rx="12" fill="#212e3c" stroke="#455d73"/><rect x="512" y="65" width="448" height="205" rx="12" fill="#212e3c" stroke="#455d73"/>
+<text x="264" y="98" font-size="21" font-weight="bold">BANKING</text><text x="736" y="98" font-size="21" font-weight="bold">FORENSIC ECONOMIC ANALYSIS</text>
+<g font-size="29" font-weight="bold" fill="#9cc5e5"><text x="264" y="137">10+ years</text><text x="736" y="137">5+ years</text></g>
+<g font-size="17"><text x="264" y="171">Financial Analysis</text><text x="264" y="196">Business Processes</text><text x="264" y="221">Customer Data</text><text x="264" y="246">Performance Analysis</text><text x="736" y="171">Economic Research</text><text x="736" y="196">Data Verification</text><text x="736" y="221">Financial Discrepancies</text><text x="736" y="246">Evidence-Based Conclusions</text></g>
+<g fill="none" stroke="#829db5" stroke-width="2.5"><path d="M264 270 V286 Q264 300 278 300 H500 M736 270 V286 Q736 300 722 300 H500 V320"/><path d="M493 313 L500 322 L507 313"/></g>
+<rect x="105" y="325" width="790" height="75" rx="10" fill="#263645" stroke="#455d73"/><text x="500" y="355" font-size="21" font-weight="bold">ANALYTICAL FOUNDATION</text><text x="500" y="382" font-size="18">Economic Expertise · Analytical Thinking · Data Reliability</text>
+<g fill="none" stroke="#829db5" stroke-width="2.5"><path d="M500 400 V427"/><path d="M493 420 L500 429 L507 420"/></g>
+<rect x="40" y="432" width="920" height="168" rx="12" fill="#29465e"/>
+<g fill="#ffffff"><text x="500" y="468" font-size="29" font-weight="bold" letter-spacing="1">DATA ANALYST</text><text x="500" y="495" font-size="19">Financial · Business · Product Analytics</text><path d="M100 509 H900" stroke="#ffffff" stroke-opacity=".25"/><text x="500" y="535" font-size="18">SQL · Python · Power BI · Tableau</text><text x="500" y="558" font-size="18">Statistics · Forecasting · Experimentation</text><text x="500" y="584" font-size="19" font-weight="bold">Turning Data into Actionable Business Insights</text></g>
+</g></svg>
