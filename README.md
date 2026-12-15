@@ -95,7 +95,7 @@ Junior Specialist Degree in Finance · September 2004 – June 2006
 
 ### Contacts
 
-Email: [vodolazskairyna@gmail.com](mailto:vodolazskairyna@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iryna-vodolazska-55123b232) · [Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/vizzes)
+Email: [vodolazskairyna@gmail.com](mailto:vodolazskairyna@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iryna-vodolazska) · [Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/vizzes)
 
 ---
 
@@ -188,6 +188,6 @@ Email: [vodolazskairyna@gmail.com](mailto:vodolazskairyna@gmail.com) · [LinkedI
 
 ### Контакты
 
-Email: [vodolazskairyna@gmail.com](mailto:vodolazskairyna@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iryna-vodolazska-55123b232) · [Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/vizzes)
+Email: [vodolazskairyna@gmail.com](mailto:vodolazskairyna@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iryna-vodolazska) · [Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/vizzes)
 
 [Back to English / К английской версии](#english)
