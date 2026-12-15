@@ -20,7 +20,11 @@ My analytical approach is guided by data reliability, economically sound conclus
 
 ### Professional Evolution
 
-![Professional Evolution](assets/professional_evolution_dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/professional_evolution_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/professional_evolution.svg">
+  <img alt="Professional Evolution" src="assets/professional_evolution.svg">
+</picture>
 
 ### Core Competencies
 
@@ -109,7 +113,11 @@ Email: [vodolazskairyna@gmail.com](mailto:vodolazskairyna@gmail.com) · [LinkedI
 
 ### Профессиональное развитие
 
-![Professional Evolution](assets/professional_evolution_dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/professional_evolution_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/professional_evolution.svg">
+  <img alt="Professional Evolution" src="assets/professional_evolution.svg">
+</picture>
 
 ### Ключевые компетенции
 
